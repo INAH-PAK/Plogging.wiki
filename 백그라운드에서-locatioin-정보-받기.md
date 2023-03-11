@@ -3,15 +3,10 @@
 발생 에러: 
 
 
-![image](https://user-images.githubusercontent.com/95750706/224477141-f03d91ed-4018-467a-8570-360f344f4af0.png)
 
 
+원인 : work manager 를 이용해 백그라운드 작업 수행의 minimum interval 시간은 15분이므로, 2초마다 사용자 데이터를 불러와야 하는 나는 사용할 수 없음.
+-> Service 와 work manager 를 이용하여 구현하여야 함.,
 
-
-
-![image](https://user-images.githubusercontent.com/95750706/224477050-ca86c9af-b219-48f8-9614-cc1e4e8b0299.png)
-
-
-원인 : 
 
 해결 방법: 
